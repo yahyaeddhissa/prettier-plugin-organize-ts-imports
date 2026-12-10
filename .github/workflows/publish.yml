@@ -2,7 +2,7 @@ name: Publish
 
 on:
   push:
-    tags: ['v*']
+    branches: [main]
 
 jobs:
   publish:
@@ -23,11 +23,16 @@ jobs:
       - name: Upgrade npm for trusted publishing
         run: npm install -g npm@latest
 
-      - name: Check tag matches package version
-        run: test "v$(node -p "require('./package.json').version")" = "$GITHUB_REF_NAME"
-
       - run: npm install
 
       - run: npm test
 
-      - run: npm publish --provenance --access public
+      - name: Publish if this version is not on npm yet
+        run: |
+          NAME=$(node -p "require('./package.json').name")
+          VERSION=$(node -p "require('./package.json').version")
+          if npm view "$NAME@$VERSION" version > /dev/null 2>&1; then
+            echo "$NAME@$VERSION is already published, skipping"
+          else
+            npm publish --provenance --access public
+          fi
