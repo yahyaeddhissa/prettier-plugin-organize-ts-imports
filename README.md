@@ -1,4 +1,4 @@
-[![Tests](https://github.com/yahyaeddhissa/prettier-plugin-organize-ts-imports/actions/workflows/test.yml/badge.svg)](https://github.com/yahyaeddhissa/prettier-plugin-organize-ts-imports/actions/workflows/test.yml)
+[![Tests](https://github.com/yahyaeddhissa/prettier-plugin-organize-ts-imports/actions/workflows/test.yml/badge.svg)](https://github.com/yahyaeddhissa/prettier-plugin-organize-ts-imports/actions/workflows/test.yml) [![Publish](https://github.com/yahyaeddhissa/prettier-plugin-organize-ts-imports/actions/workflows/publish.yml/badge.svg)](https://github.com/yahyaeddhissa/prettier-plugin-organize-ts-imports/actions/workflows/publish.yml)
 
 # Prettier Plugin: Organize TS Imports
 
