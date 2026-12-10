@@ -1,7 +1,7 @@
 {
   "name": "prettier-plugin-organize-ts-imports",
-  "version": "0.1.1",
-  "description": "Make prettier organize your TypeScript imports",
+  "version": "0.1.2",
+  "description": "Make Prettier organize your TypeScript imports",
   "keywords": [
     "prettier",
     "prettier-plugin",
