@@ -1,0 +1,57 @@
+{
+  "name": "prettier-plugin-organize-ts-imports",
+  "version": "0.1.0",
+  "description": "Make prettier organize your imports using the TypeScript language service API.",
+  "keywords": [
+    "prettier",
+    "prettier-plugin",
+    "typescript",
+    "imports",
+    "organize-imports"
+  ],
+  "main": "index.js",
+  "scripts": {
+    "test": "tsc && ava --verbose",
+    "preversion": "npm test"
+  },
+  "files": [
+    "index.js",
+    "lib",
+    "prettier.d.ts"
+  ],
+  "author": "Yahya Eddhissa (https://github.com/yahyaeddhissa)",
+  "license": "MIT",
+  "repository": "yahyaeddhissa/prettier-plugin-organize-ts-imports",
+  "homepage": "https://github.com/yahyaeddhissa/prettier-plugin-organize-ts-imports#readme",
+  "engines": {
+    "node": ">=18.18"
+  },
+  "peerDependencies": {
+    "prettier": "^3.0.0"
+  },
+  "dependencies": {
+    "typescript-bundled": "npm:typescript@~6.0.3"
+  },
+  "devDependencies": {
+    "@types/node": "24.5.2",
+    "ava": "6.4.1",
+    "prettier": "3.6.2"
+  },
+  "prettier": {
+    "printWidth": 80,
+    "singleQuote": true,
+    "trailingComma": "all",
+    "useTabs": true,
+    "overrides": [
+      {
+        "files": [
+          "package.json",
+          "*.md"
+        ],
+        "options": {
+          "useTabs": false
+        }
+      }
+    ]
+  }
+}

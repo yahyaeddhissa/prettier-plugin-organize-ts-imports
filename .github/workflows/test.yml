@@ -1,0 +1,29 @@
+name: Tests
+
+on: push
+
+jobs:
+  test:
+    strategy:
+      matrix:
+        os: ['ubuntu-latest', 'macos-latest', 'windows-latest']
+        node: [18, 20, 22]
+        prettier: ['3.6.2', '3.x']
+
+    runs-on: ${{ matrix.os }}
+
+    name: Node.js ${{ matrix.node }} on ${{ matrix.os }} with Prettier ${{ matrix.prettier }}
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Use Node.js ${{ matrix.node }}
+        uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+
+      - run: npm install
+
+      - run: npm install --no-save prettier@${{ matrix.prettier }}
+
+      - run: npm test

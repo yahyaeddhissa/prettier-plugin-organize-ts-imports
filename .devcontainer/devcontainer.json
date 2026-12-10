@@ -1,0 +1,17 @@
+{
+    "name": "@yahyaeddhissa/prettier-plugin-organize-imports",
+    "build": {
+        "dockerfile": "Dockerfile",
+        "options": [
+            "--network=host"
+        ]
+    },
+    "customizations": {
+        "vscode": {
+            "extensions": [
+                "bradlc.vscode-tailwindcss",
+                "esbenp.prettier-vscode"
+            ]
+        }
+    }
+}
